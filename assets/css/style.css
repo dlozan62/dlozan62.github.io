@@ -2060,7 +2060,46 @@ section[id] {
 
 .charter-table--wide {
   min-width: 52rem;
+  width: 100%;
+  table-layout: fixed;
 }
+
+.charter-table td,
+.charter-table th {
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: manual;
+}
+
+.charter-table thead th {
+  overflow-wrap: normal;
+  hyphens: none;
+}
+
+.charter-table--dashboard {
+  min-width: 64rem;
+  table-layout: auto;
+}
+.charter-table--dashboard .col-metric { width: 12%; }
+.charter-table--dashboard .col-definition { width: 16%; }
+.charter-table--dashboard .col-sprint { width: 11%; min-width: 9rem; }
+.charter-table--dashboard .col-decision { width: 22%; }
+.charter-table--dashboard thead th:nth-child(n+3):nth-child(-n+6),
+.charter-table--dashboard tbody td:nth-child(n+3):nth-child(-n+6) {
+  min-width: 9rem;
+}
+
+.charter-table--roadmap { min-width: 56rem; }
+.charter-table--roadmap .col-label { width: 10%; }
+.charter-table--roadmap .col-objective { width: 34%; }
+.charter-table--roadmap .col-scope { width: 38%; }
+.charter-table--roadmap .col-sprint { width: 18%; }
+
+.charter-table--slo { min-width: 52rem; }
+.charter-table--slo .col-metric { width: 20%; }
+.charter-table--slo .col-definition { width: 22%; }
+.charter-table--slo .col-sprint { width: 16%; }
+.charter-table--slo .col-decision { width: 26%; }
 
 .sprint-card--wide {
   grid-column: 1 / -1;
@@ -2578,13 +2617,24 @@ section[id] {
     overflow: visible;
   }
 
-  .charter-table {
+  .charter-table,
+  .charter-table--wide,
+  .charter-table--dashboard,
+  .charter-table--roadmap,
+  .charter-table--slo {
     min-width: 0;
     font-size: 9pt;
   }
 
   .charter-table td,.charter-table th {
     padding: .4rem;
+  }
+
+  .charter-table tr,
+  .charter-table thead,
+  .charter-table tbody {
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
 
   .decision-panel {
@@ -2787,4 +2837,27 @@ section[id] {
 }
 @media screen and (prefers-reduced-motion:reduce) {
   .sample-phone-link,.sample-phone-link:hover { transform:none; transition:none; }
+}
+
+@media screen and (max-width: 760px) {
+  .charter-table--wide thead th:first-child,
+  .charter-table--wide tbody th[scope="row"] {
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    box-shadow: 6px 0 8px -6px rgba(4, 30, 66, 0.25);
+  }
+
+  .charter-table--wide thead th:first-child {
+    z-index: 3;
+    background: #eeece5;
+  }
+
+  .charter-table--wide tbody tr:nth-child(odd) th[scope="row"] {
+    background: #fffdf8;
+  }
+
+  .charter-table--wide tbody tr:nth-child(even) th[scope="row"] {
+    background: #eeece5;
+  }
 }
