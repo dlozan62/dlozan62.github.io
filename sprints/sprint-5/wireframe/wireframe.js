@@ -91,7 +91,7 @@ document.querySelectorAll('[data-venue]').forEach(link => {
     selectedVenue = link.dataset.venue;
     const venue = venues[selectedVenue];
     document.querySelector('#venue-title').textContent = `${venue.name} at University of Texas at El Paso`;
-    document.querySelector('#venue-status').textContent = `${venue.open ? 'OPEN' : 'CLOSED'} · [opening] to [closing]`;
+    document.querySelector('#venue-status').textContent = `${venue.open ? 'OPEN' : 'CLOSED'} · Sample hours unavailable`;
     document.querySelector('#closed-note').hidden = venue.open;
     renderMenu(readFilters());
   });
@@ -102,7 +102,7 @@ const locationToggle = document.querySelector('#location-toggle');
 locationToggle.addEventListener('click', () => {
   const unavailable = locationToggle.getAttribute('aria-pressed') !== 'true';
   locationToggle.setAttribute('aria-pressed', String(unavailable));
-  locationToggle.textContent = unavailable ? 'Restore example location' : 'Preview location unavailable';
+  locationToggle.textContent = unavailable ? 'Restore Example Location' : 'Preview Location Unavailable';
   document.querySelector('#location-message').hidden = !unavailable;
   document.querySelector('#example-location').hidden = unavailable;
 });

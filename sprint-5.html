@@ -1,31 +1,33 @@
 ---
 layout: default
 title: Sprint 5
+sprint: 5
 description: Explore the DineCheck four-screen wireframe and tasks for outside-user review.
 permalink: /sprints/sprint-5/
 ---
 
 <header class="page-intro page-intro--sprint">
   <p class="course-line">Sprint 5 · Team 10 · Complete</p>
-  <h1>From interface sketch to a testable flow.</h1>
-  <p>Our low-fidelity DineCheck wireframe connects campus selection, dining options, menu details, and a campus map. It gives outside users a way to explore the proposed student experience and identify confusing steps.</p>
+  <h1>Prototype and Wireframe</h1>
+  <p>The wireframe lets reviewers choose a campus, browse dining options, read a menu, and check the map. The review tasks help us find steps that are confusing.</p>
   <div class="hero-actions">
-    <a class="button button--orange" href="{{ '/sprints/sprint-5/wireframe/' | relative_url }}">Try the interactive wireframe →</a>
-    <a class="button button--outline" href="#review-tasks">View review tasks</a>
-    <a class="button button--outline" href="#sprint5-documents">View documents</a>
+    <a class="button button--orange" href="#figma-mockup">Try the Figma Prototype →</a>
+    <a class="button button--outline" href="{{ '/sprints/sprint-5/wireframe/' | relative_url }}">Try the Interactive Wireframe →</a>
   </div>
-  <p class="source-note">November 5, 2026 · Based on the supplied Team 10 HTML/CSS wireframe. All venue, menu, stock, hours, and map information is illustrative. User feedback has not yet been recorded.</p>
+  <p class="source-note">November 5, 2026 · The prototype and wireframe use example venues, menus, hours, stock levels, and map locations. We have yet to record user feedback.</p>
 </header>
 
+{% include sprint-contents.html %}
+
 <section class="home-section" id="figma-mockup" aria-labelledby="figma-mockup-title">
-  <header class="section-top"><div><p class="eyebrow">Figma mockup</p><h2 id="figma-mockup-title">From wireframe to mockup.</h2></div></header>
+  <header class="section-top"><div><p class="eyebrow">Figma mockup</p><h2 id="figma-mockup-title">Figma Prototype</h2></div></header>
   <div class="prose">
-    <p>The Figma mockup comes after the wireframe further down this page. Tap through the prototype below the way a student would, starting from the campus search, or open the design file to see all four flows side by side.</p>
+    <p>Start with the campus search, choose a dining location, and open its menu. Use the fullscreen control for a larger view.</p>
     <p><a href="https://www.figma.com/proto/Efv9l5SmLe23QWoINOEiGR/DineCheck-App-Mockup?node-id=39-891&amp;starting-point-node-id=39%3A891&amp;page-id=28%3A1068&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;show-proto-sidebar=1">Open the prototype in Figma →</a> · <a href="https://www.figma.com/design/Efv9l5SmLe23QWoINOEiGR/DineCheck-App-Mockup?node-id=28-1068">Open the design file →</a></p>
   </div>
   <div class="figma-flows">
     <iframe class="figma-embed figma-embed--proto" title="DineCheck clickable prototype in Figma"
-            src="https://embed.figma.com/proto/Efv9l5SmLe23QWoINOEiGR/DineCheck-App-Mockup?node-id=39-891&amp;starting-point-node-id=39%3A891&amp;page-id=28%3A1068&amp;scaling=scale-down&amp;content-scaling=fixed&amp;embed-host=share"
+            src="https://embed.figma.com/proto/Efv9l5SmLe23QWoINOEiGR/DineCheck-App-Mockup?node-id=39-891&amp;starting-point-node-id=39%3A891&amp;page-id=28%3A1068&amp;scaling=contain&amp;content-scaling=fixed&amp;footer=false&amp;embed-host=dinecheck"
             loading="lazy" allowfullscreen></iframe>
     <figure class="sketch-figure figma-flow">
       <img src="{{ '/assets/images/sprint-5/figma-flow-1.jpg' | relative_url }}" width="2052" height="1092" loading="lazy" data-print-width="880"
@@ -51,17 +53,17 @@ permalink: /sprints/sprint-5/
 </section>
 
 <section class="home-section" id="screens" aria-labelledby="screens-title">
-  <header class="section-top"><div><p class="eyebrow">The student journey</p><h2 id="screens-title">Four screens, one dining decision.</h2></div></header>
+  <header class="section-top"><div><p class="eyebrow">The student journey</p><h2 id="screens-title">Wireframe Screens</h2></div></header>
   <div class="document-grid document-grid--four">
-    <article class="document-group"><p class="eyebrow">01 · Campus</p><h3>Find your campus.</h3><p>Search for UTEP, select the example result, or try a nonmatching search to see the empty state.</p><a href="{{ '/sprints/sprint-5/wireframe/#screen1' | relative_url }}">Open campus picker →</a></article>
-    <article class="document-group"><p class="eyebrow">02 · Dining</p><h3>Compare dining options.</h3><p>Set dietary preferences and allergens to avoid, compare matching sample item counts, and open a venue’s menu.</p><a href="{{ '/sprints/sprint-5/wireframe/#screen2' | relative_url }}">Open dining list →</a></article>
-    <article class="document-group"><p class="eyebrow">03 · Menu</p><h3>Check before you go.</h3><p>Compare in-stock and out-of-stock examples. Ingredient, allergen, and calorie fields remain placeholders for review.</p><a href="{{ '/sprints/sprint-5/wireframe/#screen3' | relative_url }}">Open menu view →</a></article>
-    <article class="document-group"><p class="eyebrow">04 · Map</p><h3>Explore nearby options.</h3><p>Select a numbered pin to open its matching venue. Preview the location-unavailable state without sharing device location.</p><a href="{{ '/sprints/sprint-5/wireframe/#screen4' | relative_url }}">Open schematic map →</a></article>
+    <article class="document-group"><p class="eyebrow">01 · Campus</p><h3>Find Your Campus</h3><p>Search for UTEP, select the example result, or try a nonmatching search to see the empty state.</p><a href="{{ '/sprints/sprint-5/wireframe/#screen1' | relative_url }}">Open campus picker →</a></article>
+    <article class="document-group"><p class="eyebrow">02 · Dining</p><h3>Compare Dining Options</h3><p>Set dietary preferences and allergens to avoid, compare matching sample item counts, and open a venue’s menu.</p><a href="{{ '/sprints/sprint-5/wireframe/#screen2' | relative_url }}">Open dining list →</a></article>
+    <article class="document-group"><p class="eyebrow">03 · Menu</p><h3>Check Before You Go</h3><p>Compare in-stock and out-of-stock examples. Ingredient, allergen, and calorie fields remain placeholders for review.</p><a href="{{ '/sprints/sprint-5/wireframe/#screen3' | relative_url }}">Open menu view →</a></article>
+    <article class="document-group"><p class="eyebrow">04 · Map</p><h3>Explore Nearby Options</h3><p>Select a numbered pin to open its matching venue. Preview the location-unavailable state without sharing device location.</p><a href="{{ '/sprints/sprint-5/wireframe/#screen4' | relative_url }}">Open schematic map →</a></article>
   </div>
 </section>
 
 <section class="home-section" id="review-tasks" aria-labelledby="review-title">
-  <header class="section-top"><div><p class="eyebrow">Outside-user review</p><h2 id="review-title">Try the flow. Tell us where you hesitate.</h2></div></header>
+  <header class="section-top"><div><p class="eyebrow">Outside-user review</p><h2 id="review-title">Review Tasks</h2></div></header>
   <div class="prose">
     <ol>
       <li>Find the University of Texas at El Paso and open the campus dining list.</li>
@@ -78,7 +80,7 @@ permalink: /sprints/sprint-5/
 </section>
 
 <section class="home-section" id="wireframe-updates" aria-labelledby="changes-title">
-  <header class="section-top"><div><p class="eyebrow">Wireframe updates</p><h2 id="changes-title">What this version improves.</h2></div></header>
+  <header class="section-top"><div><p class="eyebrow">Wireframe updates</p><h2 id="changes-title">Wireframe Updates</h2></div></header>
   <div class="prose"><ul>
     <li>Dietary preferences (vegetarian, vegan, gluten-free, halal), nine allergen exclusions, matching item counts, and an in-stock filter.</li>
     <li>Unknown dietary or allergen information is excluded when a relevant filter is active. Sample matches are not allergy-safety guarantees; confirm ingredients and cross-contact with staff.</li>
@@ -91,9 +93,9 @@ permalink: /sprints/sprint-5/
 </section>
 
 <section class="home-section" id="sprint5-changelog" aria-labelledby="sprint5-changelog-title">
-  <header class="section-top"><div><p class="eyebrow">Changelog</p><h2 id="sprint5-changelog-title">Sprint 5 changelog.</h2></div></header>
+  <header class="section-top"><div><p class="eyebrow">Changelog</p><h2 id="sprint5-changelog-title">Sprint 5 Changelog</h2></div></header>
   <div class="prose">
-    <p>What we revised in pages published before Sprint 5, why, and which other pages each change affected. Dates come from the repository history.</p>
+    <p>The changelog lists what changed on earlier sprint pages, why we changed it, and which pages were affected. Dates come from the repository history.</p>
   </div>
   <div class="charter-table-wrap">
     <table class="charter-table charter-table--wide">
@@ -147,11 +149,11 @@ permalink: /sprints/sprint-5/
   </div>
 </section>
 
-<section id="sprint5-contributions" class="charter-detail home-section"
+<section id="sprint5-contributions" class="charter-detail home-section contribution-statements"
           aria-labelledby="sprint5-contributions-title">
   <div class="charter-detail__heading">
     <p class="document-label">Individual accountability</p>
-    <h2 id="sprint5-contributions-title">Sprint 5 contribution statements</h2>
+    <h2 id="sprint5-contributions-title">Sprint 5 Contribution Statements</h2>
   </div>
 
   <p class="statement-intro">Each member states what they owned, what they reviewed, and how they used AI: which tool, at which stage of the PM AI Protocol, and what they changed or rejected. Each member writes their own statement.</p>
@@ -160,11 +162,11 @@ permalink: /sprints/sprint-5/
     <article class="statement" id="sprint5-statement-daniel">
       <h3>Daniel Lozano</h3>
       <dl>
-        <dt>What I owned</dt>
+        <dt>What I Owned</dt>
         <dd>I helped plan the mobile app layout and decide which features belonged on each screen.</dd>
-        <dt>What I reviewed</dt>
+        <dt>What I Reviewed</dt>
         <dd>I checked the sketches and mockups against our plan to make sure the design included the essential features.</dd>
-        <dt>AI use disclosure</dt>
+        <dt class="statement__disclosure">AI Use Disclosure</dt>
         <dd>During drafting, I used ChatGPT to clarify how I described the screen layout. I revised the wording to match how we grouped the features in the app.</dd>
       </dl>
     </article>
@@ -172,11 +174,11 @@ permalink: /sprints/sprint-5/
     <article class="statement" id="sprint5-statement-zachary">
       <h3>Zachary Carrejo</h3>
       <dl>
-        <dt>What I owned</dt>
+        <dt>What I Owned</dt>
         <dd>I worked on the Sprint 5 page and interactive wireframe, added dietary and allergen filters, and made the portal documents searchable.</dd>
-        <dt>What I reviewed</dt>
+        <dt>What I Reviewed</dt>
         <dd>I reviewed the wireframe's filtering behavior, including how it showed matching items and what appeared when there were no matches. I also checked that the review tasks covered those changes.</dd>
-        <dt>AI use disclosure</dt>
+        <dt class="statement__disclosure">AI Use Disclosure</dt>
         <dd>I used Claude and ChatGPT while drafting the Sprint 5 page and review tasks. I adjusted the suggested task wording to match what a user could actually do in the wireframe.</dd>
       </dl>
     </article>
@@ -184,11 +186,11 @@ permalink: /sprints/sprint-5/
     <article class="statement" id="sprint5-statement-jacob">
       <h3>Jacob Ordonez</h3>
       <dl>
-        <dt>What I owned</dt>
+        <dt>What I Owned</dt>
         <dd>I worked on a few features in the backup Figma prototype. I also made small wording and formatting tweaks to the Sprint 5 portal as we got it ready to submit.</dd>
-        <dt>What I reviewed</dt>
+        <dt>What I Reviewed</dt>
         <dd>Before submission, I went through the Sprint 5 sections to check that the required content was there and catch any last-minute wording or formatting issues.</dd>
-        <dt>AI use disclosure</dt>
+        <dt class="statement__disclosure">AI Use Disclosure</dt>
         <dd>I used ChatGPT for quick wording and grammar checks.</dd>
       </dl>
     </article>
@@ -196,11 +198,11 @@ permalink: /sprints/sprint-5/
     <article class="statement" id="sprint5-statement-salvador">
       <h3>Salvador Rodarte</h3>
       <dl>
-        <dt>What I owned</dt>
+        <dt>What I Owned</dt>
         <dd>I added the Figma mockup and embedded the clickable prototype on the Sprint 5 page. I also set up the changelog and contribution statement sections with PDF downloads.</dd>
-        <dt>What I reviewed</dt>
+        <dt>What I Reviewed</dt>
         <dd>I reviewed how the prototype embed and the four flow images appeared on the page. I also checked that the changelog PDF matched the portal text.</dd>
-        <dt>AI use disclosure</dt>
+        <dt class="statement__disclosure">AI Use Disclosure</dt>
         <dd>During review, I used Claude and ChatGPT for feedback on the portal text. I revised the descriptions to match the Figma flows and the actual changes recorded in the changelog.</dd>
       </dl>
     </article>
@@ -215,19 +217,13 @@ permalink: /sprints/sprint-5/
 </section>
 
 <section class="home-section" id="sprint5-documents" aria-labelledby="sprint5-documents-title">
-  <header class="section-top"><div><p class="eyebrow">Documents</p><h2 id="sprint5-documents-title">Sprint 5 documents.</h2></div></header>
-  <p>Every Sprint 5 document is on this page as text and as a PDF.</p>
+  <header class="section-top"><div><p class="eyebrow">Documents</p><h2 id="sprint5-documents-title">Sprint 5 Documents</h2></div></header>
+  <p>Read the Sprint 5 material online or download the PDFs.</p>
   <div class="document-grid">
-    <article class="document-group"><p class="eyebrow">Overview</p><h3>Wireframe overview and review tasks</h3><p>The four screens, the outside-user review tasks, and what this version improves.</p><p><a href="#screens">Read on this page →</a> · <a href="{{ '/assets/pdfs/sprint-5-overview-review-tasks.pdf' | relative_url }}" download>Download PDF ↓</a></p></article>
-    <article class="document-group"><p class="eyebrow">Wireframe</p><h3>Four annotated wireframe screens</h3><p>The interactive wireframe, and a PDF of its four annotated screens.</p><p><a href="{{ '/sprints/sprint-5/wireframe/' | relative_url }}">Open the wireframe →</a> · <a href="{{ '/assets/pdfs/sprint-5-wireframe-screens.pdf' | relative_url }}" download>Download PDF ↓</a></p></article>
-    <article class="document-group"><p class="eyebrow">Mockup</p><h3>Figma mockup</h3><p>The four mockup flows, with a link to the Figma file.</p><p><a href="#figma-mockup">Read on this page →</a> · <a href="{{ '/assets/pdfs/sprint-5-figma-mockup.pdf' | relative_url }}" download>Download PDF ↓</a></p></article>
-    <article class="document-group"><p class="eyebrow">Changelog</p><h3>Sprint 5 changelog</h3><p>What we revised in earlier pages, why, and what it affected.</p><p><a href="#sprint5-changelog">Read on this page →</a> · <a href="{{ '/assets/pdfs/sprint-5-changelog.pdf' | relative_url }}" download>Download PDF ↓</a></p></article>
-    <article class="document-group"><p class="eyebrow">Accountability</p><h3>Contribution statements</h3><p>What each member owned and reviewed, with an AI use disclosure.</p><p><a href="#sprint5-contributions">Read on this page →</a> · <a href="{{ '/assets/pdfs/sprint-5-contribution-statements.pdf' | relative_url }}" download>Download PDF ↓</a></p></article>
+    <article class="document-group"><p class="eyebrow">Overview</p><h3>Wireframe Overview and Review Tasks</h3><p>The four screens, tasks for outside reviewers, and changes to the wireframe.</p><p><a href="#screens">Read on this page →</a> · <a href="{{ '/assets/pdfs/sprint-5-overview-review-tasks.pdf' | relative_url }}" download>Download PDF ↓</a></p></article>
+    <article class="document-group"><p class="eyebrow">Wireframe</p><h3>Four Annotated Wireframe Screens</h3><p>Open the wireframe or download its four annotated screens.</p><p><a href="{{ '/sprints/sprint-5/wireframe/' | relative_url }}">Open the wireframe →</a> · <a href="{{ '/assets/pdfs/sprint-5-wireframe-screens.pdf' | relative_url }}" download>Download PDF ↓</a></p></article>
+    <article class="document-group"><p class="eyebrow">Mockup</p><h3>Figma Mockup</h3><p>The four mockup flows, with a link to the Figma file.</p><p><a href="#figma-mockup">Read on this page →</a> · <a href="{{ '/assets/pdfs/sprint-5-figma-mockup.pdf' | relative_url }}" download>Download PDF ↓</a></p></article>
+    <article class="document-group"><p class="eyebrow">Changelog</p><h3>Sprint 5 Changelog</h3><p>What we revised in earlier pages, why, and what it affected.</p><p><a href="#sprint5-changelog">Read on this page →</a> · <a href="{{ '/assets/pdfs/sprint-5-changelog.pdf' | relative_url }}" download>Download PDF ↓</a></p></article>
+    <article class="document-group"><p class="eyebrow">Accountability</p><h3>Contribution Statements</h3><p>What each member owned and reviewed, with an AI use disclosure.</p><p><a href="#sprint5-contributions">Read on this page →</a> · <a href="{{ '/assets/pdfs/sprint-5-contribution-statements.pdf' | relative_url }}" download>Download PDF ↓</a></p></article>
   </div>
 </section>
-
-<nav class="sprint-pager" aria-label="Sprint navigation">
-  <a href="{{ '/sprints/sprint-4/' | relative_url }}" rel="prev"><span>Previous</span>Sprint 4: Reliability and planning</a>
-  <a href="{{ '/sprints/' | relative_url }}"><span>All sprints</span>Sprint archive</a>
-</nav>
-

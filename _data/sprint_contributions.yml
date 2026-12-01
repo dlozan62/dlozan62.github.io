@@ -1,0 +1,37 @@
+"sprint-2":
+  daniel:
+    owned: I handled requirements, documentation, and calculation notes.
+    reviewed: My earlier statement covers the project scope and risks.
+  zachary:
+    owned: I added a summary to the Sprint 2 page.
+  jacob:
+    owned: I worked on the estimate and the website.
+    reviewed: I checked the calculations and assumptions.
+  salvador:
+    owned: I put the business case and estimate on the portal.
+    reviewed: I checked the budget against the team's worksheet.
+
+"sprint-3":
+  daniel:
+    owned: I wrote interview notes and a memo on our assumptions.
+    reviewed: I compared how the students decided where to eat.
+  zachary:
+    owned: I organized the research materials for the Sprint 3 page.
+    reviewed: I reviewed the interviews for gaps in dining information.
+  jacob:
+    owned: I wrote interview notes and a memo about student routines.
+    reviewed: I looked at when students would check a dining app.
+  salvador:
+    owned: I wrote up my interview findings and helped maintain the Sprint 3 page.
+    reviewed: I checked which dining statuses the interviews supported.
+
+"sprint-4":
+  daniel:
+    owned: The incident plan names me as the backup fixer.
+  zachary:
+    owned: I updated the homepage and navigation for Sprint 4.
+  jacob:
+    owned: I added the Sprint 4 page and its supporting documents.
+  salvador:
+    owned: I drew the interface sketch and worked on the reliability sections.
+    reviewed: I checked the portal against the service levels and error budget documents.

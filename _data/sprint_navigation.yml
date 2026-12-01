@@ -1,0 +1,57 @@
+- title: Research and Charter
+  url: /sprints/sprint-1/
+  sections:
+    - [Research Timeline, "#story"]
+    - [Project Documents, "#documents"]
+    - [Contribution Statements, "#accountability"]
+
+- title: Business Case and Budget
+  url: /sprints/sprint-2/
+  sections:
+    - [Business Case, "#business-case"]
+    - [Recommendation, "#go-no-go"]
+    - [Estimation Appendix, "#estimation-appendix"]
+    - [One-Page Budget, "#budget"]
+    - [ROI Analysis, "#roi"]
+    - [Contribution Statements, "#sprint2-contributions"]
+    - [Changelog, /sprints/sprint-2/changelog/]
+
+- title: Interviews and Competitor Research
+  url: /sprints/sprint-3/
+  sections:
+    - [Findings, "#overview-title"]
+    - [Student Interviews, "#interview-record"]
+    - [Interview Notes, "#interview-notes"]
+    - [Competitor Analysis, "#competitor-analysis"]
+    - [Contradiction Memos, "#contradiction-memo"]
+    - [Risks, "#candidate-risks"]
+    - [Changelog, "#change-note"]
+    - [Where DineCheck Could Fit, "#competitive-landscape"]
+    - [Evidence Log, "#evidence-log"]
+    - [Contribution Statements, "#sprint3-contributions"]
+    - [Documents, "#sprint-downloads"]
+
+- title: Reliability Planning
+  url: /sprints/sprint-4/
+  sections:
+    - [Overview, "#overview-title"]
+    - [Service Levels, "#service-levels"]
+    - [Error Budgets, "#error-budgets"]
+    - [Incident Review, "#incident-review"]
+    - [Interface Sketch, "#interface-sketch"]
+    - [Agile Roadmap, "#agile-roadmap"]
+    - [Delivery Dashboard, "#delivery-dashboard"]
+    - [Changelog, "#sprint4-changelog"]
+    - [Contribution Statements, "#sprint4-contributions"]
+    - [Documents, "#sprint4-documents"]
+
+- title: Prototype and Wireframe
+  url: /sprints/sprint-5/
+  sections:
+    - [Figma Prototype, "#figma-mockup"]
+    - [Wireframe Screens, "#screens"]
+    - [Review Tasks, "#review-tasks"]
+    - [Wireframe Updates, "#wireframe-updates"]
+    - [Changelog, "#sprint5-changelog"]
+    - [Contribution Statements, "#sprint5-contributions"]
+    - [Documents, "#sprint5-documents"]

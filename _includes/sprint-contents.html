@@ -1,0 +1,11 @@
+{% assign sprint_index = page.sprint | minus: 1 %}
+{% assign current_sprint = site.data.sprint_navigation[sprint_index] %}
+<nav class="on-page-nav" aria-label="Sprint {{ page.sprint }} contents">
+  <p class="on-page-nav__title">On this page</p>
+  <ul>
+    {% for section in current_sprint.sections %}
+      {% assign first_char = section[1] | slice: 0 %}
+      <li><a href="{% if first_char == '#' %}{{ section[1] }}{% else %}{{ section[1] | relative_url }}{% endif %}">{{ section[0] }}</a></li>
+    {% endfor %}
+  </ul>
+</nav>

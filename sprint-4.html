@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Sprint 4
+sprint: 4
 description: DineCheck Sprint 4 service levels, error budgets, and interface sketch.
 permalink: /sprints/sprint-4/
 ---
@@ -10,33 +11,29 @@ permalink: /sprints/sprint-4/
   <!-- INTRODUCTION -->
   <header class="page-intro page-intro--sprint sprint-lead sprint-research-intro sprint3-intro">
     <p class="course-line">Sprint 4 · Team 10</p>
-    <h1>Planning a more reliable DineCheck.</h1>
+    <h1>Reliability Plans and Interface Sketch</h1>
     <p>
-      During Sprint 4, our team prepared a Service Levels plan, an Error Budgets
-      document, and an early interface sketch. These deliverables focused on
-      reliability planning and design ideas.
+      We proposed reliability targets for the project portal, worked out how many
+      failures each target would allow, and sketched the mobile interface.
     </p>
-    <div class="hero-actions">
-      <a class="button button--orange" href="#service-levels">Explore our work</a>
-      <a class="button button--outline" href="#sprint4-documents">View documents</a>
-    </div>
     <p class="source-note">
-      Team 10 · November 2, 2026. Reliability targets and procedures are
-      proposed plans, not measured performance or implemented systems.
+      Team 10 · November 2, 2026. These targets and procedures are proposals.
     </p>
   </header>
+
+{% include sprint-contents.html %}
 
   <!-- OVERVIEW -->
   <section class="sprint3-overview" aria-labelledby="overview-title">
     <div class="sprint3-overview-heading">
       <p class="eyebrow">At a glance</p>
-      <h2 id="overview-title">Our Sprint 4 work.</h2>
+      <h2 id="overview-title">Sprint 4 Overview</h2>
     </div>
 
     <div class="sprint3-findings">
       <article>
         <span>01 / Reliability</span>
-        <h3>Defining service expectations.</h3>
+        <h3>Service Targets and Incident Response</h3>
         <p>
           Proposed service targets, incident responsibilities, and
           response procedures for the DineCheck project portal.
@@ -46,45 +43,26 @@ permalink: /sprints/sprint-4/
 
       <article>
         <span>02 / Planning</span>
-        <h3>Understanding error budgets.</h3>
+        <h3>Allowable Failures and Release Decisions</h3>
         <p>
-          Calculating acceptable failure allowances and considering
-          how reliability should affect future releases.
+          We worked out how many failures the targets would allow and what to do before the next release if those limits were reached.
         </p>
         <a href="#error-budgets">View error budgets →</a>
       </article>
 
       <article>
         <span>03 / Design and reflection</span>
-        <h3>Preparing for the next sprint.</h3>
+        <h3>Early Mobile Interface Sketch</h3>
         <p>
-          An early interface sketch showing how students could
-          move through a possible DineCheck mobile interface.
+          The sketch shows how students might move through the app.
         </p>
-        <a href="#interface-sketch">Explore our planning →</a>
+        <a href="#interface-sketch">View interface sketch →</a>
       </article>
     </div>
   </section>
 
   <!-- MAIN CONTENT -->
   <div class="sprint3-layout">
-
-    <!-- SIDE NAVIGATION -->
-    <nav class="on-page-nav sprint3-nav" aria-label="Sprint 4 sections">
-      <p class="eyebrow">On this page</p>
-      <ul>
-        <li><a href="#service-levels">01 Service levels</a></li>
-        <li><a href="#error-budgets">02 Error budgets</a></li>
-        <li><a href="#incident-review">03 Incident review</a></li>
-        <li><a href="#interface-sketch">04 Interface sketch</a></li>
-        <li><a href="#agile-roadmap">05 Agile roadmap</a></li>
-        <li><a href="#delivery-dashboard">06 Delivery dashboard</a></li>
-        <li><a href="#sprint4-changelog">07 Changelog</a></li>
-        <li><a href="#sprint4-contributions">08 Contributions</a></li>
-        <li><a href="#sprint4-documents">09 Documents</a></li>
-      </ul>
-      <a class="sprint3-back" href="#page-top">Back to top ↑</a>
-    </nav>
 
     <div class="charter-page sprint-research sprint3-content">
       <div class="charter-page__sections">
@@ -94,7 +72,7 @@ permalink: /sprints/sprint-4/
                  aria-labelledby="service-levels-title">
           <header class="charter-section__heading">
             <p class="eyebrow">01 · Reliability</p>
-            <h2 id="service-levels-title">Service levels</h2>
+            <h2 id="service-levels-title">Service Levels</h2>
             <p>Team 10 Living Project Portal: Service Levels (proposed team plan), November 2, 2026.</p>
           </header>
 
@@ -106,7 +84,7 @@ permalink: /sprints/sprint-4/
               proposed for team adoption; these are targets, not measured results.
             </p>
 
-            <h3 id="sl-targets">1. Our targets</h3>
+            <h3 id="sl-targets">1. Our Targets</h3>
             <div class="charter-table-wrap">
               <table class="charter-table">
                 <caption>Service level objectives</caption>
@@ -118,7 +96,7 @@ permalink: /sprints/sprint-4/
               </table>
             </div>
 
-            <h3 id="sl-measurement">1.1 Measurement setup</h3>
+            <h3 id="sl-measurement">1.1 Measurement Setup</h3>
             <p>
               Schedule checks and retain timestamps and results. Count a failed
               scheduled run as a failure until investigated; log monitoring gaps
@@ -129,7 +107,7 @@ permalink: /sprints/sprint-4/
 
             <p>Section 2, error budgets and policy, is <a href="#error-budgets">below</a>.</p>
 
-            <h3 id="sl-escalation">3. Escalation plan: Severity, response, and communication</h3>
+            <h3 id="sl-escalation">3. Escalation Plan: Severity, Response, and Communication</h3>
             <p>
               Proposed support hours: Monday-Friday, 8:00 a.m.-6:00 p.m.,
               America/Denver. Timers begin at detection during those hours, or at
@@ -149,7 +127,7 @@ permalink: /sprints/sprint-4/
               </table>
             </div>
 
-            <h3 id="sl-roles">3.1 Incident roles</h3>
+            <h3 id="sl-roles">3.1 Incident Roles</h3>
             <div class="charter-table-wrap">
               <table class="charter-table">
                 <caption>Incident roles</caption>
@@ -163,7 +141,7 @@ permalink: /sprints/sprint-4/
               </table>
             </div>
 
-            <h3 id="sl-how">3.2 How escalation works</h3>
+            <h3 id="sl-how">3.2 How Escalation Works</h3>
             <p>
               The person who notices the issue records the URL, detection time,
               symptoms, and supporting evidence, then alerts Zachary in the team
@@ -189,12 +167,12 @@ permalink: /sprints/sprint-4/
                  aria-labelledby="error-budgets-title">
           <header class="charter-section__heading">
             <p class="eyebrow">02 · Reliability planning</p>
-            <h2 id="error-budgets-title">Error budgets and policy</h2>
+            <h2 id="error-budgets-title">Error Budgets and Policy</h2>
             <p>Error Budgets: Two-Week Period.</p>
           </header>
 
           <div class="prose">
-            <h3 id="eb-availability">Availability budget</h3>
+            <h3 id="eb-availability">Availability Budget</h3>
             <p>
               14 x 24 x 60 = 20,160 minutes. At 0.5% allowed failure, the budget is
               100.8 minutes (1 hour, 40 minutes, 48 seconds). With whole one-minute
@@ -202,7 +180,7 @@ permalink: /sprints/sprint-4/
               above 99.5%.
             </p>
 
-            <h3 id="eb-download">Download budget</h3>
+            <h3 id="eb-download">Download Budget</h3>
             <p>
               floor(total document checks x 0.01) failed checks. For example, 15
               documents checked daily for 14 days produce 210 checks and allow 2
@@ -210,7 +188,7 @@ permalink: /sprints/sprint-4/
               total.
             </p>
 
-            <h3 id="eb-policy">For either budget</h3>
+            <h3 id="eb-policy">For Either Budget</h3>
             <p>
               At 50% used, prioritize reliability work and review upcoming changes.
               At exhaustion, pause feature releases and fix the affected service.
@@ -219,7 +197,7 @@ permalink: /sprints/sprint-4/
               14-day window.
             </p>
 
-            <h3 id="eb-owner">Decision owner and notification</h3>
+            <h3 id="eb-owner">Decision Owner and Notification</h3>
             <p>
               <strong>Decision owner:</strong> Zachary, as incident commander,
               applies the policy using the logs; Jacob supplies download results.
@@ -230,7 +208,7 @@ permalink: /sprints/sprint-4/
               recovery plan, and sends a daily update until recovery.
             </p>
 
-            <h3 id="eb-dora">Link to delivery (DORA) metrics</h3>
+            <h3 id="eb-dora">Link to Delivery (DORA) Metrics</h3>
             <p>
               If either budget is exhausted, the next sprint publishes only through
               reviewed pull requests that pass the validator, accepting lower
@@ -251,7 +229,7 @@ permalink: /sprints/sprint-4/
                  aria-labelledby="incident-review-title">
           <header class="charter-section__heading">
             <p class="eyebrow">03 · Incident analysis</p>
-            <h2 id="incident-review-title">Blameless incident review: Sprint 3 document download links</h2>
+            <h2 id="incident-review-title">Blameless Incident Review: Sprint 3 Document Download Links</h2>
             <p>Section 4 of our Service Levels document, in full.</p>
           </header>
 
@@ -296,7 +274,7 @@ permalink: /sprints/sprint-4/
               </table>
             </div>
 
-            <h3 id="incident-causes">4. Contributing causes</h3>
+            <h3 id="incident-causes">4. Contributing Causes</h3>
             <p>
               The publishing process allowed encoded template syntax into link
               attributes. Existing validation did not reject this pattern before the
@@ -306,7 +284,7 @@ permalink: /sprints/sprint-4/
               every push (to verify in Settings &gt; Pages &gt; Source).
             </p>
 
-            <h3 id="incident-went-well">5. What went well</h3>
+            <h3 id="incident-went-well">5. What Went Well</h3>
             <p>
               Version history preserved the defect and repair for review. The fix
               addressed both the links and the validation gap. Added tests cover
@@ -314,7 +292,7 @@ permalink: /sprints/sprint-4/
               the chance of the same defect recurring.
             </p>
 
-            <h3 id="incident-actions">6. Follow-up actions</h3>
+            <h3 id="incident-actions">6. Follow-Up Actions</h3>
             <div class="charter-table-wrap">
               <table class="charter-table">
                 <caption>Follow-up actions, each with an owner and a date</caption>
@@ -346,7 +324,7 @@ permalink: /sprints/sprint-4/
                  aria-labelledby="interface-sketch-title">
           <header class="charter-section__heading">
             <p class="eyebrow">04 · Design</p>
-            <h2 id="interface-sketch-title">Interface sketch</h2>
+            <h2 id="interface-sketch-title">Interface Sketch</h2>
             <p>An early mobile interface concept for DineCheck.</p>
           </header>
 
@@ -357,7 +335,7 @@ permalink: /sprints/sprint-4/
               mobile interface.
             </p>
 
-            <h3>Ideas shown in the sketch</h3>
+            <h3>Ideas Shown in the Sketch</h3>
             <p>
               <strong>Campus selection:</strong> A screen for choosing
               a campus.
@@ -394,7 +372,7 @@ permalink: /sprints/sprint-4/
                  aria-labelledby="agile-roadmap-title">
           <header class="charter-section__heading">
             <p class="eyebrow">05 · Planning</p>
-            <h2 id="agile-roadmap-title">Agile roadmap</h2>
+            <h2 id="agile-roadmap-title">Agile Roadmap</h2>
             <p>Sprint objectives and velocity targets.</p>
           </header>
 
@@ -426,7 +404,7 @@ permalink: /sprints/sprint-4/
                  aria-labelledby="delivery-dashboard-title">
           <header class="charter-section__heading">
             <p class="eyebrow">06 · Measurement</p>
-            <h2 id="delivery-dashboard-title">Delivery dashboard</h2>
+            <h2 id="delivery-dashboard-title">Delivery Dashboard</h2>
             <p>DORA metrics and service level objectives for Sprints 1–4, each tied to a decision.</p>
           </header>
 
@@ -438,7 +416,7 @@ permalink: /sprints/sprint-4/
             </p>
             <!-- TODO: The team counts each value from the repository’s commit history and the site’s publish history, writes down how it counted, and sets every threshold marked TODO. No value is shown until it has been counted. -->
 
-            <h3>DORA delivery metrics</h3>
+            <h3>DORA Delivery Metrics</h3>
             <div class="charter-table-wrap">
               <table class="charter-table charter-table--wide">
                 <caption>Delivery metrics by sprint</caption>
@@ -453,7 +431,7 @@ permalink: /sprints/sprint-4/
               </table>
             </div>
 
-            <h3>Service level objectives</h3>
+            <h3>Service Level Objectives</h3>
             <div class="charter-table-wrap">
               <table class="charter-table charter-table--wide">
                 <caption>SLO attainment by sprint</caption>
@@ -477,7 +455,7 @@ permalink: /sprints/sprint-4/
                  aria-labelledby="sprint4-changelog-title">
           <header class="charter-section__heading">
             <p class="eyebrow">07 · Track</p>
-            <h2 id="sprint4-changelog-title">Sprint 4 changelog</h2>
+            <h2 id="sprint4-changelog-title">Sprint 4 Changelog</h2>
             <p>What we revised in pages published before Sprint 4, why, and what it affected downstream.</p>
           </header>
 
@@ -540,7 +518,7 @@ permalink: /sprints/sprint-4/
                  aria-labelledby="sprint4-documents-title">
           <header class="charter-section__heading">
             <p class="eyebrow">09 · Documentation</p>
-            <h2 id="sprint4-documents-title">Sprint 4 documents</h2>
+            <h2 id="sprint4-documents-title">Sprint 4 Documents</h2>
             <p>Read each document above, or download its PDF.</p>
           </header>
 
@@ -549,7 +527,7 @@ permalink: /sprints/sprint-4/
             <details class="sprint3-entry" open>
               <summary>
                 <span>Service Levels</span>
-                <span class="sprint3-entry-meta">PDF available</span>
+                <span class="sprint3-entry-meta">PDF Available</span>
               </summary>
               <div class="sprint3-entry-body">
                 <p>
@@ -568,7 +546,7 @@ permalink: /sprints/sprint-4/
             <details class="sprint3-entry">
               <summary>
                 <span>Error Budgets — Two-Week Period</span>
-                <span class="sprint3-entry-meta">PDF available</span>
+                <span class="sprint3-entry-meta">PDF Available</span>
               </summary>
               <div class="sprint3-entry-body">
                 <p>
@@ -586,7 +564,7 @@ permalink: /sprints/sprint-4/
             <details class="sprint3-entry">
               <summary>
                 <span>Interface Sketch</span>
-                <span class="sprint3-entry-meta">PDF available</span>
+                <span class="sprint3-entry-meta">PDF Available</span>
               </summary>
               <div class="sprint3-entry-body">
                 <p>
@@ -603,7 +581,7 @@ permalink: /sprints/sprint-4/
             <details class="sprint3-entry">
               <summary>
                 <span>Agile Roadmap</span>
-                <span class="sprint3-entry-meta">PDF available</span>
+                <span class="sprint3-entry-meta">PDF Available</span>
               </summary>
               <div class="sprint3-entry-body">
                 <p>
@@ -622,7 +600,7 @@ permalink: /sprints/sprint-4/
             <details class="sprint3-entry">
               <summary>
                 <span>Delivery Dashboard</span>
-                <span class="sprint3-entry-meta">PDF available</span>
+                <span class="sprint3-entry-meta">PDF Available</span>
               </summary>
               <div class="sprint3-entry-body">
                 <p>
@@ -641,7 +619,7 @@ permalink: /sprints/sprint-4/
             <details class="sprint3-entry">
               <summary>
                 <span>Sprint 4 Changelog</span>
-                <span class="sprint3-entry-meta">PDF available</span>
+                <span class="sprint3-entry-meta">PDF Available</span>
               </summary>
               <div class="sprint3-entry-body">
                 <p>What we revised in earlier pages during Sprint 4, why, and what it affected.</p>
@@ -657,7 +635,7 @@ permalink: /sprints/sprint-4/
             <details class="sprint3-entry">
               <summary>
                 <span>Sprint 4 Contribution Statements</span>
-                <span class="sprint3-entry-meta">PDF available</span>
+                <span class="sprint3-entry-meta">PDF Available</span>
               </summary>
               <div class="sprint3-entry-body">
                 <p>What each member owned and reviewed, with an AI use disclosure.</p>
@@ -679,19 +657,6 @@ permalink: /sprints/sprint-4/
         </section>
 
       </div>
-
-      <!-- BOTTOM NAVIGATION -->
-      <nav class="sprint-pager" aria-label="Sprint navigation">
-        <a href="{{ '/sprints/sprint-3/' | relative_url }}" rel="prev">
-          <span>Previous</span>
-          Sprint 3: Research and findings
-        </a>
-        <a href="{{ '/sprints/' | relative_url }}">
-          <span>All sprints</span>
-          Sprint archive
-        </a>
-        <a href="{{ '/sprints/sprint-5/' | relative_url }}" rel="next"><span>Next</span>Sprint 5: Interactive wireframe</a>
-      </nav>
 
     </div>
   </div>

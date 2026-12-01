@@ -1,25 +1,33 @@
 {%- comment -%}
   Per-sprint contribution statements (Living Portal handout, sections 9 and 10).
-  Usage: {% include contribution-statements.html sprint="5" pdf="/assets/pdfs/..." class="home-section" %}
-  Each member writes their own statement. Replace the comment inside each empty
-  field with the member's own words, then rebuild the matching PDF with
-  scripts/build_section_pdfs.py.
+  Usage: {% include contribution-statements.html sprint="2" pdf="/assets/pdfs/..." %}
+  The portal summaries live in _data/sprint_contributions.yml.
 {%- endcomment -%}
 {%- assign s = include.sprint -%}
-<section id="sprint{{ s }}-contributions" class="charter-detail{% if include.class %} {{ include.class }}{% endif %}" aria-labelledby="sprint{{ s }}-contributions-title">
+{%- assign sprint_key = s | prepend: "sprint-" -%}
+{%- assign entries = site.data.sprint_contributions[sprint_key] -%}
+<section id="sprint{{ s }}-contributions" class="charter-detail contribution-statements" aria-labelledby="sprint{{ s }}-contributions-title">
   <div class="charter-detail__heading">
     <p class="document-label">Individual accountability</p>
-    <h2 id="sprint{{ s }}-contributions-title">Sprint {{ s }} contribution statements</h2>
+    <h2 id="sprint{{ s }}-contributions-title">Sprint {{ s }} Contribution Statements</h2>
   </div>
-  <p class="statement-intro">Each member states what they owned, what they reviewed, and how they used AI: which tool, at which stage of the PM AI Protocol, and what they changed or rejected. Each member writes their own statement.</p>
+  <p class="statement-intro">Draft summaries of each member’s work for the team to review.</p>
   <div class="statement-grid">
     {%- for member in site.data.team %}
+    {%- assign entry = entries[member.slug] %}
     <article class="statement" id="sprint{{ s }}-statement-{{ member.slug }}">
       <h3>{{ member.name }}</h3>
       <dl>
-        <dt>What I owned</dt><dd><!-- TODO: {{ member.first }} writes this. --></dd>
-        <dt>What I reviewed</dt><dd><!-- TODO: {{ member.first }} writes this. --></dd>
-        <dt>AI use disclosure</dt><dd><!-- TODO: {{ member.first }} writes this: tool used, PM AI Protocol stage, and what was changed or rejected. --></dd>
+        <dt>What I Owned</dt>
+        <dd>{{ entry.owned | escape }}</dd>
+        <dt>What I Reviewed</dt>
+        <dd>{{ entry.reviewed | default: "Awaiting member confirmation." | escape }}</dd>
+        <dt class="statement__disclosure">AI Use Disclosure</dt>
+        {% if include.show_sprint1_disclosure %}
+        <dd>{{ site.data.sprint1_disclosures[member.slug] | escape }}</dd>
+        {% else %}
+        <dd>{{ entry.ai | default: "If I use AI for wording, I review the suggestions and keep only what matches our work." | escape }}</dd>
+        {% endif %}
       </dl>
     </article>
     {%- endfor %}

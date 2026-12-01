@@ -74,8 +74,37 @@ document.querySelectorAll('.charter-table-wrap').forEach((region, index) => {
 });
 window.addEventListener('load', () => tableRegions.forEach((refresh) => refresh()));
 
+// Keep section links reachable on phones without horizontal scrolling.
+const sectionNav = document.querySelector('.on-page-nav');
+if (sectionNav) {
+  const list = sectionNav.querySelector('ul');
+  const toggle = document.createElement('button');
+  list.id = 'report-section-links';
+  toggle.type = 'button';
+  toggle.className = 'section-menu-toggle';
+  toggle.textContent = 'On This Page';
+  toggle.setAttribute('aria-controls', list.id);
+  toggle.setAttribute('aria-expanded', 'false');
+  list.before(toggle);
+  sectionNav.classList.add('has-section-menu');
+  toggle.addEventListener('click', () => {
+    toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
+  });
+  list.addEventListener('click', (event) => {
+    const link = event.target.closest('a');
+    if (!link || !toggle.offsetWidth) return;
+    toggle.setAttribute('aria-expanded', 'false');
+    if (!link.hash || !link.getAttribute('href').startsWith('#')) return;
+    const target = document.getElementById(decodeURIComponent(link.hash.slice(1)));
+    if (target) {
+      target.tabIndex = -1;
+      target.focus({ preventScroll: true });
+    }
+  });
+}
+
 // Highlight section links without changing the report's layout.
-const sectionLinks = [...document.querySelectorAll('.on-page-nav a[href^="#"]')];
+const sectionLinks = [...document.querySelectorAll('.on-page-nav li a[href^="#"]')];
 const sections = sectionLinks.map((link) => ({
   link,
   section: document.getElementById(decodeURIComponent(link.hash.slice(1))),
@@ -84,8 +113,10 @@ const sections = sectionLinks.map((link) => ({
 if (sections.length) {
   const highlight = () => {
     let active = null;
+    const offset = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
     sections.forEach((item) => {
-      if (item.section.getBoundingClientRect().top <= 140) active = item;
+      const margin = parseFloat(getComputedStyle(item.section).scrollMarginTop) || 0;
+      if (item.section.getBoundingClientRect().top <= offset + margin + 1) active = item;
     });
     sections.forEach((item) => {
       if (item === active) item.link.setAttribute('aria-current', 'location');

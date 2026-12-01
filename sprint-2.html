@@ -1,36 +1,27 @@
 ---
 layout: default
 title: Sprint 2
+sprint: 2
 description: Team 10's Sprint 2 record for DineCheck, covering the business case, estimation appendix, one-page budget, and ROI analysis.
 permalink: /sprints/sprint-2/
 ---
 
 <header class="page-intro page-intro--sprint sprint-lead">
   <p class="course-line">Sprint 2 · Business case · Revised October 5, 2026</p>
-  <h1>The business case for DineCheck.</h1>
+  <h1>Business Case and Budget</h1>
   <p>
-    We estimated the first part of DineCheck using function points and use-case
-    points, used a rate of $60 per hour, and compared the expected costs and benefits.
+    We used function points and use-case points to estimate the initial scope.
+    We priced the work at $60 per hour and compared the expected costs and benefits.
   </p>
 </header>
 
+{% include sprint-contents.html %}
+
 <section class="decision-summary" aria-labelledby="summary-title">
-  <div><p class="eyebrow">Sprint 2 at a glance</p><h2 id="summary-title">Go, with conditions.</h2><p>We recommend moving forward if we can arrange reliable staff updates and work with campus dining. The numbers below are estimates; we haven’t secured funding or promised a delivery date.</p><a class="text-link" href="#go-no-go">Read the recommendation →</a></div>
+  <div><p class="eyebrow">Sprint 2 at a glance</p><h2 id="summary-title">Recommendation</h2><p>We recommend moving forward if we can arrange reliable staff updates and work with campus dining. The numbers below are estimates. We haven’t secured funding or promised a delivery date.</p><a class="text-link" href="#go-no-go">Read the Recommendation →</a></div>
   <dl class="summary-metrics"><div><dt>Expected team effort</dt><dd>694 <span>hours</span></dd></div><div><dt>Total budget request</dt><dd>$45,919</dd></div><div><dt>Estimated schedule</dt><dd>5.8 <span>weeks</span></dd></div><div><dt>Effort range</dt><dd>294–1,150 <span>hours</span></dd></div></dl>
   <p class="summary-assumptions">Schedule assumes four people at 30 productive hours each per week. Budget includes non-labor costs, contingency, and management reserve. <a href="#final-range">Estimate assumptions</a> · <a href="#budget">Budget breakdown</a></p>
 </section>
-
-<nav class="on-page-nav" aria-label="Sprint 2 documents">
-  <ul>
-    <li><a href="#business-case">Business case</a></li>
-    <li><a href="#go-no-go">Recommendation</a></li>
-    <li><a href="#estimation-appendix">Estimation appendix</a></li>
-    <li><a href="#budget">One-page budget</a></li>
-    <li><a href="#roi">ROI analysis</a></li>
-    <li><a href="#sprint2-contributions">Contribution statements</a></li>
-    <li><a href="{{ '/sprints/sprint-2/changelog/' | relative_url }}">Changelog</a></li>
-  </ul>
-</nav>
 
 <div class="charter-page">
 
@@ -39,14 +30,14 @@ permalink: /sprints/sprint-2/
        =================================================================== -->
   <section id="business-case" class="doc-part" aria-labelledby="business-case-title">
     <header class="doc-part__header">
-      <h2 id="business-case-title">Business case</h2>
-      <p>Who would gain from DineCheck and what the first slice would cost, then what could go wrong. Our go/no-go recommendation is at the end.</p>
-      <a class="button" href="{{ '/assets/pdfs/sprint-2-business-case.pdf' | relative_url }}" download>Business case · PDF</a>
+      <h2 id="business-case-title">Business Case</h2>
+      <p>The case estimates what the proposed work would cost, who could benefit, and what could go wrong.</p>
+      <a class="button" href="{{ '/assets/pdfs/sprint-2-business-case.pdf' | relative_url }}" download>Business Case · PDF</a>
     </header>
 
     <div class="charter-page__sections">
       <section id="decision" class="charter-section" aria-labelledby="decision-title">
-        <header class="charter-section__heading"><h3 id="decision-title">What is being decided</h3></header>
+        <header class="charter-section__heading"><h3 id="decision-title">What the Proposed Work Would Cover</h3></header>
         <div class="charter-section__content prose">
           <p>
             The request is to build one slice of DineCheck: students can see which
@@ -63,7 +54,7 @@ permalink: /sprints/sprint-2/
       </section>
 
       <section id="problem" class="charter-section" aria-labelledby="problem-title">
-        <header class="charter-section__heading"><h3 id="problem-title">Students find out after they arrive</h3></header>
+        <header class="charter-section__heading"><h3 id="problem-title">Students Find Out After They Arrive</h3></header>
         <div class="charter-section__content prose">
           <p>
             Students often learn a dining location is closed or an item is sold
@@ -83,7 +74,7 @@ permalink: /sprints/sprint-2/
       </section>
 
       <section id="value" class="charter-section" aria-labelledby="value-title">
-        <header class="charter-section__heading"><h3 id="value-title">Value analysis</h3></header>
+        <header class="charter-section__heading"><h3 id="value-title">Value Analysis</h3></header>
         <div class="charter-section__content">
           <div class="charter-table-wrap">
             <table class="charter-table">
@@ -119,7 +110,7 @@ permalink: /sprints/sprint-2/
       </section>
 
       <section id="cost" class="charter-section" aria-labelledby="cost-title">
-        <header class="charter-section__heading"><h3 id="cost-title">What the slice costs</h3></header>
+        <header class="charter-section__heading"><h3 id="cost-title">What the Slice Costs</h3></header>
         <div class="charter-section__content">
           <div class="charter-table-wrap">
             <table class="charter-table charter-table--numbers">
@@ -138,7 +129,7 @@ permalink: /sprints/sprint-2/
       </section>
 
       <section id="risks" class="charter-section" aria-labelledby="risks-title">
-        <header class="charter-section__heading"><h3 id="risks-title">Risks and mitigation</h3></header>
+        <header class="charter-section__heading"><h3 id="risks-title">Risks and Mitigation</h3></header>
         <div class="charter-section__content">
           <div class="charter-table-wrap">
             <table class="charter-table">
@@ -158,7 +149,7 @@ permalink: /sprints/sprint-2/
       </section>
 
       <section id="options" class="charter-section" aria-labelledby="options-title">
-        <header class="charter-section__heading"><h3 id="options-title">Options for the sponsor</h3></header>
+        <header class="charter-section__heading"><h3 id="options-title">Options for the Sponsor</h3></header>
         <div class="charter-section__content">
           <div class="charter-table-wrap">
             <table class="charter-table">
@@ -175,7 +166,7 @@ permalink: /sprints/sprint-2/
       </section>
 
       <section id="go-no-go" class="charter-section" aria-labelledby="go-title">
-        <header class="charter-section__heading"><h3 id="go-title">Go/no-go</h3></header>
+        <header class="charter-section__heading"><h3 id="go-title">Go/No-Go</h3></header>
         <div class="charter-section__content prose">
           <div class="team-decision">
             <p class="team-decision__verdict">Go, with conditions</p>
@@ -191,14 +182,14 @@ permalink: /sprints/sprint-2/
        =================================================================== -->
   <section id="estimation-appendix" class="doc-part" aria-labelledby="appendix-title">
     <header class="doc-part__header">
-      <h2 id="appendix-title">Estimation appendix</h2>
+      <h2 id="appendix-title">Estimation Appendix</h2>
       <p>One slice of DineCheck estimated twice, with function points and use-case points.</p>
-      <a class="button" href="{{ '/assets/pdfs/sprint-2-estimation-appendix.pdf' | relative_url }}" download>Estimation appendix · PDF</a>
+      <a class="button" href="{{ '/assets/pdfs/sprint-2-estimation-appendix.pdf' | relative_url }}" download>Estimation Appendix · PDF</a>
     </header>
 
     <div class="charter-page__sections">
       <section id="slice" class="charter-section" aria-labelledby="slice-title">
-        <header class="charter-section__heading"><p class="document-label">Step 1</p><h3 id="slice-title">Our slice</h3></header>
+        <header class="charter-section__heading"><p class="document-label">Step 1</p><h3 id="slice-title">Our Slice</h3></header>
         <div class="charter-section__content">
           <div class="charter-table-wrap">
             <table class="charter-table">
@@ -234,7 +225,7 @@ permalink: /sprints/sprint-2/
       </section>
 
       <section id="methods" class="charter-section" aria-labelledby="methods-title">
-        <header class="charter-section__heading"><p class="document-label">Step 2</p><h3 id="methods-title">Two methods</h3></header>
+        <header class="charter-section__heading"><p class="document-label">Step 2</p><h3 id="methods-title">Two Methods</h3></header>
         <div class="charter-section__content prose">
           <p><strong>Our two methods:</strong> 1. Function Points 2. Use-Case Points</p>
           <p><strong>Why these two use different starting information:</strong> Function Points estimate the system based on what users enter, view, and what data the system stores, while Use-Case Points estimate the system based on the actors who interact with it and the use cases they perform.</p>
@@ -242,7 +233,7 @@ permalink: /sprints/sprint-2/
       </section>
 
       <section id="function-points" class="charter-section" aria-labelledby="fp-title">
-        <header class="charter-section__heading"><p class="document-label">Step 3A</p><h3 id="fp-title">Function points</h3></header>
+        <header class="charter-section__heading"><p class="document-label">Step 3A</p><h3 id="fp-title">Function Points</h3></header>
         <div class="charter-section__content">
           <div class="charter-table-wrap">
             <table class="charter-table charter-table--numbers">
@@ -280,7 +271,7 @@ permalink: /sprints/sprint-2/
       </section>
 
       <section id="use-case-points" class="charter-section" aria-labelledby="ucp-title">
-        <header class="charter-section__heading"><p class="document-label">Step 3B</p><h3 id="ucp-title">Use-case points</h3></header>
+        <header class="charter-section__heading"><p class="document-label">Step 3B</p><h3 id="ucp-title">Use-Case Points</h3></header>
         <div class="charter-section__content">
           <div class="prose">
             <p><strong>Actors and use cases:</strong> The Student is a complex actor (3) because the student interacts with the system through a screen. Dining staff are also a complex actor (3) because they use the staff update form, so UAW = 6. The five student use cases are each simple (5), giving 25. The two staff use cases add 10 (average) and 5 (simple), so UUCW = 40. The mobile visibility story is treated as a usability requirement rather than a separate use case.</p>
@@ -325,7 +316,7 @@ permalink: /sprints/sprint-2/
       </section>
 
       <section id="team-size" class="charter-section" aria-labelledby="team-size-title">
-        <header class="charter-section__heading"><p class="document-label">Step 4</p><h3 id="team-size-title">Team-size check</h3></header>
+        <header class="charter-section__heading"><p class="document-label">Step 4</p><h3 id="team-size-title">Team-Size Check</h3></header>
         <div class="charter-section__content">
           <div class="charter-table-wrap">
             <table class="charter-table">
@@ -349,7 +340,7 @@ permalink: /sprints/sprint-2/
       </section>
 
       <section id="comparison" class="charter-section" aria-labelledby="comparison-title">
-        <header class="charter-section__heading"><p class="document-label">Step 5</p><h3 id="comparison-title">Comparing the two estimates</h3></header>
+        <header class="charter-section__heading"><p class="document-label">Step 5</p><h3 id="comparison-title">Comparing the Two Estimates</h3></header>
         <div class="charter-section__content">
           <div class="charter-table-wrap">
             <table class="charter-table">
@@ -377,7 +368,7 @@ permalink: /sprints/sprint-2/
       </section>
 
       <section id="final-range" class="charter-section" aria-labelledby="final-title">
-        <header class="charter-section__heading"><p class="document-label">Step 6</p><h3 id="final-title">Our estimate</h3></header>
+        <header class="charter-section__heading"><p class="document-label">Step 6</p><h3 id="final-title">Our Estimate</h3></header>
         <div class="charter-section__content">
           <div class="charter-table-wrap">
             <table class="charter-table">
@@ -407,14 +398,14 @@ permalink: /sprints/sprint-2/
        =================================================================== -->
   <section id="budget" class="doc-part" aria-labelledby="budget-title">
     <header class="doc-part__header">
-      <h2 id="budget-title">One-page budget</h2>
+      <h2 id="budget-title">One-Page Budget</h2>
       <p>Revised October 5, 2026. Loaded rate: $60/hour, the instructor-provided rate for CS 4390/5388.</p>
-      <a class="button" href="{{ '/assets/pdfs/sprint-2-one-page-budget.pdf' | relative_url }}" download>One-page budget · PDF</a>
+      <a class="button" href="{{ '/assets/pdfs/sprint-2-one-page-budget.pdf' | relative_url }}" download>One-Page Budget · PDF</a>
     </header>
 
     <div class="charter-page__sections">
       <section id="budget-assumptions" class="charter-section" aria-labelledby="budget-assumptions-title">
-        <header class="charter-section__heading"><h3 id="budget-assumptions-title">1. Write the assumptions</h3></header>
+        <header class="charter-section__heading"><h3 id="budget-assumptions-title">1. Write the Assumptions</h3></header>
         <div class="charter-section__content">
           <div class="charter-table-wrap">
             <table class="charter-table">
@@ -432,7 +423,7 @@ permalink: /sprints/sprint-2/
       </section>
 
       <section id="budget-staff" class="charter-section" aria-labelledby="budget-staff-title">
-        <header class="charter-section__heading"><h3 id="budget-staff-title">2. Convert and staff</h3></header>
+        <header class="charter-section__heading"><h3 id="budget-staff-title">2. Convert and Staff</h3></header>
         <div class="charter-section__content">
           <div class="prose">
             <p>From Session 9, our planning estimate is 694 team hours. This is the expected (PERT) value from our revised estimation worksheet, which gives a range of 294 to 1,150 hours.</p>
@@ -455,7 +446,7 @@ permalink: /sprints/sprint-2/
       </section>
 
       <section id="budget-price" class="charter-section" aria-labelledby="budget-price-title">
-        <header class="charter-section__heading"><h3 id="budget-price-title">3. Price it</h3></header>
+        <header class="charter-section__heading"><h3 id="budget-price-title">3. Price It</h3></header>
         <div class="charter-section__content">
           <div class="prose"><p>694 hours × $60/hour = $41,640 (5.34 FTE-months at $7,800 per FTE-month, which is $60 × 130 hours)</p></div>
           <div class="charter-table-wrap">
@@ -489,7 +480,7 @@ permalink: /sprints/sprint-2/
       </section>
 
       <section id="budget-risks" class="charter-section" aria-labelledby="budget-risks-title">
-        <header class="charter-section__heading"><h3 id="budget-risks-title">4. Price the risks</h3></header>
+        <header class="charter-section__heading"><h3 id="budget-risks-title">4. Price the Risks</h3></header>
         <div class="charter-section__content">
           <div class="charter-table-wrap">
             <table class="charter-table charter-table--numbers">
@@ -526,7 +517,7 @@ permalink: /sprints/sprint-2/
       </section>
 
       <section id="budget-operating" class="charter-section" aria-labelledby="budget-operating-title">
-        <header class="charter-section__heading"><h3 id="budget-operating-title">5. Operating cost (per year, separate from the build)</h3></header>
+        <header class="charter-section__heading"><h3 id="budget-operating-title">5. Operating Cost (per Year, Separate From the Build)</h3></header>
         <div class="charter-section__content">
           <div class="charter-table-wrap">
             <table class="charter-table charter-table--numbers">
@@ -552,14 +543,14 @@ permalink: /sprints/sprint-2/
        =================================================================== -->
   <section id="roi" class="doc-part" aria-labelledby="roi-title">
     <header class="doc-part__header">
-      <h2 id="roi-title">ROI analysis</h2>
+      <h2 id="roi-title">ROI Analysis</h2>
       <p>Section 6 of our One-Page Budget and ROI Analysis, revised October 5, 2026.</p>
-      <a class="button" href="{{ '/assets/pdfs/sprint-2-roi-analysis.pdf' | relative_url }}" download>ROI analysis · PDF</a>
+      <a class="button" href="{{ '/assets/pdfs/sprint-2-roi-analysis.pdf' | relative_url }}" download>ROI Analysis · PDF</a>
     </header>
 
     <div class="charter-page__sections">
       <section id="roi-inputs" class="charter-section" aria-labelledby="roi-inputs-title">
-        <header class="charter-section__heading"><h3 id="roi-inputs-title">6. ROI analysis</h3></header>
+        <header class="charter-section__heading"><h3 id="roi-inputs-title">6. ROI Analysis</h3></header>
         <div class="charter-section__content">
           <div class="prose">
             <p>DineCheck does not sell anything directly to its users, so the return is the value of wasted trips students no longer make and the time they save. We are assuming at some point a paid collaboration with universities could be reached that could give an ROI. Every input below is an assumption except the wage.</p>
@@ -596,26 +587,21 @@ permalink: /sprints/sprint-2/
           </div>
           <div class="prose">
             <p>Break-even: about 735 weekly users, or about 22 minutes saved per avoided trip, with the other inputs unchanged.</p>
-            <h4 id="roi-revenue">Revenue sources not in this ROI</h4>
+            <h4 id="roi-revenue">Revenue Sources Not in This ROI</h4>
             <p>DineCheck has no cost-return strategy yet other than collaboration: partnerships with universities, and advertising through collaborations with the university or with places near campus. None of these has been priced, so the ROI above counts only the value of student time saved.</p>
           </div>
         </div>
       </section>
     </div>
   </section>
-    </div>
-  </section>
 
-  {% include contribution-statements.html sprint="2" pdf="/assets/pdfs/sprint-2-contribution-statements.pdf" %}
+  {% include contribution-statements.html sprint="2" show_sprint1_disclosure=true pdf="/assets/pdfs/sprint-2-contribution-statements.pdf" %}
 
-  <aside class="disclosure disclosure--page" aria-labelledby="sprint-2-ai-title">
-    <h2 id="sprint-2-ai-title" class="disclosure__title">AI use disclosure</h2>
+  <aside class="disclosure disclosure--page statement" aria-labelledby="sprint-2-ai-title">
+    <h2 id="sprint-2-ai-title" class="disclosure__title">AI Use Disclosure</h2>
     <p>
-      Claude Opus 5.5 & GPT-Sol 6.1, both AI coding assistants, helped revise the webpage styling, organize the changelog, and this page.
+      The project’s AI use disclosures list Claude Opus 5.5 and GPT-Sol 6.1.
+    </p>
   </aside>
 
-  <nav class="sprint-pager" aria-label="Sprint navigation">
-    <a href="{{ '/sprints/sprint-1/' | relative_url }}" rel="prev"><span>Previous</span>Sprint 1: Research and charter</a>
-    <a href="{{ '/sprints/sprint-2/changelog/' | relative_url }}"><span>Sprint 2</span>Changelog</a>
-  </nav>
 </div>

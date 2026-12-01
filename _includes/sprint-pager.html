@@ -1,0 +1,21 @@
+{% assign sprint_count = site.data.sprint_navigation | size %}
+<nav class="sprint-pager" aria-label="Sprint navigation">
+  {% if page.sprint > 1 %}
+    {% assign prev_number = page.sprint | minus: 1 %}
+    {% assign prev_index = prev_number | minus: 1 %}
+    {% assign prev_sprint = site.data.sprint_navigation[prev_index] %}
+    <a class="sprint-pager__prev" href="{{ prev_sprint.url | relative_url }}" rel="prev">
+      <span>← Previous sprint</span>
+      Sprint {{ prev_number }} · {{ prev_sprint.title }}
+    </a>
+  {% endif %}
+  <a class="sprint-pager__archive" href="{{ '/sprints/' | relative_url }}">All sprints</a>
+  {% if page.sprint < sprint_count %}
+    {% assign next_number = page.sprint | plus: 1 %}
+    {% assign next_sprint = site.data.sprint_navigation[page.sprint] %}
+    <a class="sprint-pager__next" href="{{ next_sprint.url | relative_url }}" rel="next">
+      <span>Next sprint →</span>
+      Sprint {{ next_number }} · {{ next_sprint.title }}
+    </a>
+  {% endif %}
+</nav>
