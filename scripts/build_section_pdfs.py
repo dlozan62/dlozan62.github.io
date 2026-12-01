@@ -97,6 +97,7 @@ h3, h4 { color: #041e42; font-size: 11.5pt; margin: 10pt 0 3pt; }
 .source { color: #526174; font-size: 8.5pt; }
 caption { font-weight: bold; color: #041e42; text-align: left; }
 th { background: #eef2f7; color: #041e42; text-align: left; }
+tr, thead, tbody { page-break-inside: avoid; break-inside: avoid; }
 dt { font-weight: bold; color: #041e42; margin-top: 6pt; }
 """
 
@@ -205,9 +206,27 @@ def page_file(route):
     return SITE / route.strip("/") / "index.html"
 
 
-def wrap(title, sprint, route, ids, body, landscape=False):
+# Slightly tighter type for the delivery dashboard so LibreOffice does not
+# split a table row across pages (it ignores CSS break-inside on <tr>).
+TIGHT = {"sprint-4-delivery-dashboard.pdf"}
+TIGHT_CSS = """
+body { font-size: 8.5pt; line-height: 1.22; }
+h1 { font-size: 15pt; margin: 4pt 0 2pt; }
+h2 { font-size: 11pt; margin: 6pt 0 2pt; }
+h3, h4 { font-size: 10pt; margin: 5pt 0 2pt; }
+td, th, caption { font-size: 8pt; }
+p { margin: 0 0 5pt; }
+.running { margin: 0 0 4pt; }
+.source { margin: 0 0 5pt; }
+@page { size: 11in 8.5in; margin: 0.55in; }
+"""
+
+
+def wrap(title, sprint, route, ids, body, landscape=False, tight=False):
     anchor = f"{SITE_URL}{route}#{ids[0]}"
     css = PRINT_CSS.replace("size: 8.5in 11in", "size: 11in 8.5in") if landscape else PRINT_CSS
+    if tight:
+        css += TIGHT_CSS
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <title>{escape(title)}</title><style>{css}</style></head><body>
 <p class="running">Team 10 · DineCheck · CS 4390/5388 Software Project Management · Sprint {sprint}</p>
@@ -249,7 +268,7 @@ def build_document(name, route, ids, sprint, title, work):
         raise SystemExit(f"{name}: section(s) not found in {source}: {', '.join(missing)}")
     body = "\n".join(parser.sections[i] for i in ids)
     html_path = work / (Path(name).stem + ".html")
-    html_path.write_text(wrap(title, sprint, route, ids, body, name in LANDSCAPE), encoding="utf-8")
+    html_path.write_text(wrap(title, sprint, route, ids, body, name in LANDSCAPE, name in TIGHT), encoding="utf-8")
     set_metadata(convert(html_path, work), PDFS / name, title, sprint)
 
 

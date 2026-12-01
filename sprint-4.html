@@ -373,28 +373,37 @@ permalink: /sprints/sprint-4/
           <header class="charter-section__heading">
             <p class="eyebrow">05 · Planning</p>
             <h2 id="agile-roadmap-title">Agile Roadmap</h2>
-            <p>Sprint objectives and velocity targets.</p>
+            <p>Sprint objectives and the documents each sprint published.</p>
           </header>
 
           <div class="prose">
-            <!-- TODO: The team writes each sprint objective and sets a velocity target and unit (for example, pages or documents published per sprint). Nothing below is a target until the team fills it in. -->
             <div class="charter-table-wrap">
-              <table class="charter-table charter-table--wide">
-                <caption>Sprint objectives and velocity targets</caption>
-                <thead><tr><th scope="col">Sprint</th><th scope="col">Published scope (from its portal page)</th><th scope="col">Sprint objective</th><th scope="col">Velocity target</th><th scope="col">Actual</th></tr></thead>
+              <table class="charter-table charter-table--wide charter-table--roadmap">
+                <caption>Sprint objectives and measured velocity</caption>
+                <colgroup>
+                  <col class="col-label">
+                  <col class="col-objective">
+                  <col class="col-scope">
+                  <col class="col-sprint">
+                </colgroup>
+                <thead><tr><th scope="col">Sprint</th><th scope="col">Sprint objective</th><th scope="col">Published scope (from its portal page)</th><th scope="col">Documents published</th></tr></thead>
                 <tbody>
-                  <tr><th scope="row">Sprint 1</th><td>Market research, business strategy, project charter, contribution statements</td><td><!-- TODO --></td><td><!-- TODO --></td><td><!-- TODO --></td></tr>
-                  <tr><th scope="row">Sprint 2</th><td>Business case, estimation appendix, one-page budget, changelog</td><td><!-- TODO --></td><td><!-- TODO --></td><td><!-- TODO --></td></tr>
-                  <tr><th scope="row">Sprint 3</th><td>Interviews, team notes, contradiction memos, competitor research, evidence log, candidate risks, change note</td><td><!-- TODO --></td><td><!-- TODO --></td><td><!-- TODO --></td></tr>
-                  <tr><th scope="row">Sprint 4</th><td>Service levels, error budgets, incident review, interface sketch</td><td><!-- TODO --></td><td><!-- TODO --></td><td><!-- TODO --></td></tr>
-                  <tr><th scope="row">Sprint 5</th><td>Interactive wireframe, outside-user review tasks, Figma mockup</td><td><!-- TODO --></td><td><!-- TODO --></td><td><!-- TODO --></td></tr>
+                  <tr><th scope="row">Sprint 1</th><td>Choose and justify the project through market research, the business strategy behind it, and a complete charter.</td><td>Market research, business strategy, project charter, contribution statements</td><td>6 PDFs</td></tr>
+                  <tr><th scope="row">Sprint 2</th><td>Decide whether the project is worth building, with a business case that includes a go/no-go recommendation, an estimate, and an ROI analysis.</td><td>Business case, estimation appendix, one-page budget, changelog</td><td>7 PDFs</td></tr>
+                  <tr><th scope="row">Sprint 3</th><td>Test our assumptions against student interviews and compare existing dining and map tools.</td><td>Interviews, team notes, contradiction memos, competitor research, evidence log, candidate risks, change note</td><td>17 PDFs</td></tr>
+                  <tr><th scope="row">Sprint 4</th><td>Set reliability targets for the portal, work out the failures they allow, sketch the mobile interface, and add this roadmap and dashboard.</td><td>Service levels, error budgets, incident review, interface sketch</td><td>7 PDFs</td></tr>
+                  <tr><th scope="row">Sprint 5</th><td>Turn the sketch into a wireframe and Figma mockup, and give outside users review tasks.</td><td>Interactive wireframe, outside-user review tasks, Figma mockup</td><td>5 PDFs</td></tr>
                 </tbody>
               </table>
             </div>
             <p class="source-note">
-              Capacity on record: the Sprint 2 schedule assumes four people at 30
-              productive hours each per week. That is an estimation assumption, not a
-              velocity target.
+              Objectives come from the Living Project Portal guidelines, section 3
+              (Sprints 1–2), and from the published Sprint 3–5 pages and Session 15,
+              slide 42 (Sprint 4). Velocity is measured as the PDFs linked from each
+              sprint’s pages (42 in total). The team did not write numeric velocity targets
+              before the sprints, so none are shown. The capacity on record is the Sprint 2
+              schedule, which assumes four people at 30 productive hours each per week.
+              That is an estimation assumption, not a velocity target.
             </p>
           </div>
         </section>
@@ -414,38 +423,66 @@ permalink: /sprints/sprint-4/
               Sprint 4. Each metric names the decision it triggers. Delivery metrics
               describe the team and are not used in peer evaluation.
             </p>
-            <!-- TODO: The team counts each value from the repository’s commit history and the site’s publish history, writes down how it counted, and sets every threshold marked TODO. No value is shown until it has been counted. -->
-
             <h3>DORA Delivery Metrics</h3>
             <div class="charter-table-wrap">
-              <table class="charter-table charter-table--wide">
+              <table class="charter-table charter-table--wide charter-table--dashboard">
                 <caption>Delivery metrics by sprint</caption>
+                <colgroup>
+                  <col class="col-metric">
+                  <col class="col-definition">
+                  <col class="col-sprint">
+                  <col class="col-sprint">
+                  <col class="col-sprint">
+                  <col class="col-sprint">
+                  <col class="col-decision">
+                </colgroup>
                 <thead><tr><th scope="col">Metric</th><th scope="col">On our portal</th><th scope="col">Sprint 1</th><th scope="col">Sprint 2</th><th scope="col">Sprint 3</th><th scope="col">Sprint 4</th><th scope="col">Decision it triggers</th></tr></thead>
                 <tbody>
-                  <tr><th scope="row">Change lead time</th><td>First commit on a page change until it is live on the public site</td><td><!-- TODO --></td><td><!-- TODO --></td><td><!-- TODO --></td><td><!-- TODO --></td><td>If either error budget is exhausted, the next sprint publishes only through reviewed pull requests that pass the validator, accepting a longer lead time. <!-- TODO: other threshold --></td></tr>
-                  <tr><th scope="row">Deployment frequency</th><td>Publishes to the live site per week</td><td><!-- TODO --></td><td><!-- TODO --></td><td><!-- TODO --></td><td><!-- TODO --></td><td>Same budget rule: reviewed pull requests only, accepting lower deployment frequency. <!-- TODO: other threshold --></td></tr>
-                  <tr><th scope="row">Change fail rate</th><td>Share of publishes that broke a page, a link, or the layout</td><td><!-- TODO --></td><td><!-- TODO --></td><td>One known defect: the encoded download links (<a href="#incident-review">incident review</a>). Whether it reached the live site is unconfirmed. <!-- TODO: rate --></td><td><!-- TODO --></td><td>Same budget rule: reviewed pull requests that pass the validator, for a lower change fail rate. <!-- TODO: other threshold --></td></tr>
-                  <tr><th scope="row">Rework rate</th><td>Share of publishes that were unplanned fixes</td><td><!-- TODO --></td><td><!-- TODO --></td><td><!-- TODO --></td><td><!-- TODO --></td><td><!-- TODO: Threshold and action --></td></tr>
-                  <tr><th scope="row">Recovery time</th><td>From a broken page being noticed until it is fixed on the live site</td><td><!-- TODO --></td><td><!-- TODO --></td><td>Not recorded: detection and live-recovery times for the encoded-link incident are unconfirmed. <!-- TODO --></td><td><!-- TODO --></td><td><!-- TODO: Threshold and action --></td></tr>
-                </tbody>
-              </table>
-            </div>
-
-            <h3>Service Level Objectives</h3>
-            <div class="charter-table-wrap">
-              <table class="charter-table charter-table--wide">
-                <caption>SLO attainment by sprint</caption>
-                <thead><tr><th scope="col">Objective</th><th scope="col">Target and window</th><th scope="col">Sprints 1–3</th><th scope="col">Sprint 4</th><th scope="col">Decision it triggers</th></tr></thead>
-                <tbody>
-                  <tr><th scope="row">Portal availability (owner: Zachary Carrejo)</th><td>99.5% of scheduled one-minute checks succeed, rolling 14 days. Budget: 100 failed checks.</td><td>No SLO defined before Sprint 4</td><td>Not measured: scheduled checks were not yet running. <!-- TODO --></td><td>At 50% of budget used, prioritize reliability work and review upcoming changes. When exhausted, pause feature releases until the fix is verified and the target is met again.</td></tr>
-                  <tr><th scope="row">Document downloads (owner: Jacob Ordonez)</th><td>99% of daily document-link checks succeed, rolling 14 days. Budget: floor(checks × 0.01).</td><td>No SLO defined before Sprint 4</td><td>Not measured: scheduled checks were not yet running. <!-- TODO --></td><td>Same policy as availability. Salvador informs the team and instructor within 4 support hours of budget exhaustion.</td></tr>
+                  <tr><th scope="row">Change lead time</th><td>First commit on a page change until it is live on the public site</td><td>Median 0.8 min (58 commits). Longest 4.9 days.</td><td>Median 18.8 min (12 commits). Longest 91 min.</td><td>Median 0.7 min (34 commits). Longest 2 min.</td><td>Median 1.0 min (8 commits). Longest 27 min.</td><td>If either error budget is exhausted, the next sprint publishes only through reviewed pull requests that pass the validator, accepting a longer lead time. <!-- TODO: other threshold --></td></tr>
+                  <tr><th scope="row">Deployment frequency</th><td>Publishes to the live site per week</td><td>30.9 per week (53 publishes in 12 days)</td><td>6.5 per week (13 in 14 days)</td><td>16.5 per week (33 in 14 days)</td><td>3.3 per week (7 in 15 days)</td><td>The same budget rule applies, reviewed pull requests only, accepting lower deployment frequency. <!-- TODO: other threshold --></td></tr>
+                  <tr><th scope="row">Change fail rate</th><td>Share of publishes that broke a page, a link, or the layout</td><td>9% (5 of 53)</td><td>23% (3 of 13)</td><td>3% (1 of 33)</td><td>14% (1 of 7). The encoded download links (<a href="#incident-review">incident review</a>) were live Oct 20, 12:35–13:05 MDT.</td><td>The same budget rule applies, reviewed pull requests that pass the validator, for a lower change fail rate. <!-- TODO: other threshold --></td></tr>
+                  <tr><th scope="row">Rework rate</th><td>Share of publishes that were unplanned fixes</td><td>17% (9 of 53)</td><td>46% (6 of 13)</td><td>12% (4 of 33)</td><td>14% (1 of 7)</td><td>If rework rate tops 30% in a sprint, we add a pre-publish link check. Sprint 2 was the only sprint above that line.</td></tr>
+                  <tr><th scope="row">Recovery time</th><td>From a broken page being noticed until it is fixed on the live site</td><td>Median 7 min, longest 12 (5 incidents)</td><td>Median 6 min, longest 51 (3 incidents)</td><td>3 min (1 incident)</td><td>30 min (1 incident)</td><td>If a broken page stays live more than 30 minutes, we revert to the last good commit before fixing forward. Sprint 2’s 51-minute incident passed that line. Sprint 4’s incident lasted 30 minutes.</td></tr>
                 </tbody>
               </table>
             </div>
             <p class="source-note">
-              Metric definitions: Session 15, Delivery Metrics. Targets, budgets, and
-              policies: our Service Levels document (sections 1–2). The incident
-              comes from the review above.
+              We counted from the repository’s commit history and GitHub’s Pages
+              deployment history, in Mountain time. Sprint windows are Sprint 1 Sep 10–21,
+              Sprint 2 Sep 22–Oct 5, Sprint 3 Oct 6–19, and Sprint 4 Oct 20–Nov 3. A publish is
+              a push to the main branch that GitHub Pages deployed successfully. Lead time
+              runs from a commit’s author time to the first publish that contains it. A
+              publish counts as failed when a later publish restores, reverts, or fixes it,
+              or when the site validator failed on it; rework counts the fixing publishes.
+              Which publishes count as failed or rework is a judgment from commit messages.
+              The repository does not record when anyone noticed a problem, so recovery
+              time runs from the broken publish going live to the fix going live and is an
+              upper bound. Every publish and commit behind these numbers is listed in
+              <a href="https://github.com/dlozan62/dlozan62.github.io/blob/main/docs/delivery-metrics.md">docs/delivery-metrics.md</a>.
+            </p>
+
+            <h3>Service Level Objectives</h3>
+            <div class="charter-table-wrap">
+              <table class="charter-table charter-table--wide charter-table--slo">
+                <caption>SLO attainment by sprint</caption>
+                <colgroup>
+                  <col class="col-metric">
+                  <col class="col-definition">
+                  <col class="col-sprint">
+                  <col class="col-sprint">
+                  <col class="col-decision">
+                </colgroup>
+                <thead><tr><th scope="col">Objective</th><th scope="col">Target and window</th><th scope="col">Sprints 1–3</th><th scope="col">Sprint 4</th><th scope="col">Decision it triggers</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Portal availability (owner Zachary Carrejo)</th><td>99.5% of scheduled one-minute checks succeed, rolling 14 days. The budget is 100 failed checks.</td><td>No SLO defined before Sprint 4</td><td>Not measured, because scheduled checks were not yet running. <!-- TODO --></td><td>At 50% of budget used, prioritize reliability work and review upcoming changes. When exhausted, pause feature releases until the fix is verified and the target is met again.</td></tr>
+                  <tr><th scope="row">Document downloads (owner Jacob Ordonez)</th><td>99% of daily document-link checks succeed, rolling 14 days. The budget is floor(checks × 0.01).</td><td>No SLO defined before Sprint 4</td><td>Not measured, because scheduled checks were not yet running. <!-- TODO --></td><td>Same policy as availability. Salvador informs the team and instructor within 4 support hours of budget exhaustion.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="source-note">
+              Metric definitions come from Session 15, Delivery Metrics. Targets, budgets,
+              and policies come from our Service Levels document (sections 1–2). The
+              incident comes from the review above.
             </p>
           </div>
         </section>
@@ -585,8 +622,8 @@ permalink: /sprints/sprint-4/
               </summary>
               <div class="sprint3-entry-body">
                 <p>
-                  Sprint objectives and velocity targets. Values are still to be
-                  written by the team.
+                  Sprint objectives for Sprints 1–5 and the documents published
+                  in each.
                 </p>
                 <div class="research-download__links">
                   <a href="{{ '/sprints/sprint-4/#agile-roadmap' | relative_url }}">Read on this page →</a>
@@ -604,8 +641,8 @@ permalink: /sprints/sprint-4/
               </summary>
               <div class="sprint3-entry-body">
                 <p>
-                  DORA metrics and SLOs for Sprints 1–4, each tied to a decision.
-                  Values are still to be counted by the team.
+                  DORA metrics and SLOs for Sprints 1–4, each tied to a decision,
+                  counted from the repository and deployment history.
                 </p>
                 <div class="research-download__links">
                   <a href="{{ '/sprints/sprint-4/#delivery-dashboard' | relative_url }}">Read on this page →</a>
